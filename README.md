@@ -1,2 +1,2 @@
-RG# lnq-management
+# lnq-management
 business management system
